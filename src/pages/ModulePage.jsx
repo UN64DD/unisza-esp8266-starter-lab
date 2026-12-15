@@ -32,7 +32,7 @@ export default function ModulePage() {
             aria-pressed={done}
           >
             {done ? <CheckCircle2 size={16} /> : <Circle size={16} />}
-            {done ? 'Completed — mark as not done' : 'Mark module complete'}
+            {done ? 'Mark as not done' : 'Mark module complete'}
           </button>
         </div>
       </PageHeader>
@@ -40,7 +40,7 @@ export default function ModulePage() {
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]">
         <div className="space-y-6">
           <SectionCard title="Learning objectives" kicker="By the end of this module">
-            <p className="text-[0.9rem] leading-7 text-[var(--text-muted)]">This module follows the LEARN → EXPLORE → PRACTICE → TEST → BUILD pattern. The complete interactive lesson for this module is being assembled in the next phases.</p>
+            <p className="text-[0.9rem] leading-7 text-[var(--text-muted)]">This module follows the Learn, explore, practice, test, build pattern. The complete interactive lesson for this module is being assembled in the next phases.</p>
             <ul className="mt-5 space-y-3">
               {module.objectives.map((o) => (
                 <li key={o} className="flex gap-3 text-[0.86rem] leading-6 text-[var(--text-muted)]">

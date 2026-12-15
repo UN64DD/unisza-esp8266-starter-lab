@@ -61,7 +61,7 @@ export default function Hardware() {
             </div>
             <div className="mt-4 flex items-center gap-3 rounded-md border border-[var(--line)] bg-[var(--bg-inset)] p-3 text-[0.8rem] text-[var(--text-muted)]">
               <Cpu size={18} className="shrink-0 text-[var(--accent)]" />
-              <span>You will see “D1, D2, D5…” on the board. These are NodeMCU labels — they map to internal GPIO numbers. Module 01 explains this.</span>
+              <span>You will see D1, D2, D5 on the board. These are NodeMCU labels; they map to internal GPIO numbers. Module 01 explains this.</span>
             </div>
           </SectionCard>
 
@@ -81,7 +81,7 @@ export default function Hardware() {
           <SectionCard title="USB cable check" kicker="Common issue">
             <div className="flex gap-3 text-[0.84rem] leading-7 text-[var(--text-muted)]">
               <Cable size={18} className="mt-1 shrink-0 text-[var(--accent)]" />
-              <p>Many USB cables are charge-only. If your board powers on but never appears as a port, try a different cable — this is the #1 setup problem.</p>
+              <p>Many USB cables are charge-only. If your board powers on but never appears as a port, try a different cable. This is the most common setup problem.</p>
             </div>
           </SectionCard>
         </div>

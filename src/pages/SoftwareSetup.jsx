@@ -23,23 +23,23 @@ const steps = [
   {
     id: 'port',
     title: 'Verify the COM port',
-    detail: 'Plug in the board with a data cable. In Arduino IDE, check Tools → Port. If no port appears, try another cable before reinstalling drivers.',
+    detail: 'Plug in the board with a data cable. In Arduino IDE, check Tools > Port. If no port appears, try another cable before reinstalling drivers.',
   },
   {
     id: 'boards',
     title: 'Install the ESP8266 board package',
-    detail: 'In Arduino IDE, open Tools → Board → Boards Manager, search for “esp8266”, and install the package by ESP8266 Community.',
+    detail: 'In Arduino IDE, open Tools > Board > Boards Manager, search for "esp8266", and install the package by ESP8266 Community.',
     link: { label: 'ESP8266 Arduino Core (source & docs)', href: 'https://github.com/esp8266/Arduino' },
   },
   {
     id: 'config',
     title: 'Select board settings',
-    detail: 'Go to Tools → Board → ESP8266 Boards → NodeMCU 1.0 (ESP-12E Module). Set Upload Speed to 115200 and CPU Frequency to 80 MHz.',
+    detail: 'Go to Tools > Board > ESP8266 Boards > NodeMCU 1.0 (ESP-12E Module). Set Upload Speed to 115200 and CPU Frequency to 80 MHz.',
   },
   {
     id: 'upload',
     title: 'Upload a first sketch',
-    detail: 'Open File → Examples → 01.Basics → Blink. Click Upload. Wait for “Done uploading”. If it fails, see Troubleshooting.',
+    detail: 'Open File > Examples > 01.Basics > Blink. Click Upload. Wait for "Done uploading". If it fails, see Troubleshooting.',
   },
 ];
 
@@ -103,7 +103,7 @@ export default function SoftwareSetup() {
                     {s.id === 'upload' && (
                       <div className="mt-3 flex items-center gap-2 rounded-md border border-[var(--line)] bg-[var(--bg-inset)] p-3 text-[0.8rem] text-[var(--text-muted)]">
                         <Info size={16} className="shrink-0 text-[var(--accent)]" />
-                        Success looks like: “Sketch uses … bytes” then “Done uploading”.
+                        Success looks like: "Sketch uses ... bytes" then "Done uploading".
                       </div>
                     )}
                   </div>
@@ -118,15 +118,15 @@ export default function SoftwareSetup() {
             <div className="flex gap-3">
               <Usb size={18} className="mt-0.5 shrink-0 text-[var(--accent)]" />
               <p className="text-[0.84rem] leading-7 text-[var(--text-muted)]">
-                CH340 and CP210x are <span className="text-[var(--text)]">alternative</span> USB-to-serial chips. Install one driver — the one that matches your board. Installing both is unnecessary.
+                CH340 and CP210x are <span className="text-[var(--text)]">alternative</span> USB-to-serial chips. Install one driver, the one that matches your board. Installing both is unnecessary.
               </p>
             </div>
             <div className="mt-4 grid gap-2">
               <div className="panel-inset p-3 text-[0.78rem] leading-6 text-[var(--text-muted)]">
-                <span className="font-medium text-[var(--text)]">CH340 / CH341:</span> common on low-cost NodeMCU boards. Often marked “CH340G” near USB.
+                <span className="font-medium text-[var(--text)]">CH340 / CH341:</span> common on low-cost NodeMCU boards. Often marked "CH340G" near USB.
               </div>
               <div className="panel-inset p-3 text-[0.78rem] leading-6 text-[var(--text-muted)]">
-                <span className="font-medium text-[var(--text)]">CP210x:</span> common on official or higher-quality boards. Often marked “CP2102”.
+                <span className="font-medium text-[var(--text)]">CP210x:</span> common on official or higher-quality boards. Often marked "CP2102".
               </div>
             </div>
           </SectionCard>

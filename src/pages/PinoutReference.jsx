@@ -5,7 +5,7 @@ const pins = [
   { pin: 'D1 / GPIO5', type: 'Digital / I2C SCL', note: 'Commonly used as SCL for I2C displays.' },
   { pin: 'D2 / GPIO4', type: 'Digital / I2C SDA', note: 'Commonly used as SDA for I2C displays.' },
   { pin: 'D3 / GPIO0', type: 'Digital', note: 'Boot mode pin. Holding LOW at reset enters flashing mode.' },
-  { pin: 'D4 / GPIO2', type: 'Digital / built-in LED', note: 'Onboard LED is active-low. Boot mode pin — keep HIGH at boot.' },
+  { pin: 'D4 / GPIO2', type: 'Digital / built-in LED', note: 'Onboard LED is active-low. Boot mode pin. Keep HIGH at boot.' },
   { pin: 'D5 / GPIO14', type: 'Digital / PWM', note: 'Supports PWM output.' },
   { pin: 'D6 / GPIO12', type: 'Digital / PWM', note: 'Supports PWM output.' },
   { pin: 'D7 / GPIO13', type: 'Digital / PWM', note: 'Supports PWM output.' },

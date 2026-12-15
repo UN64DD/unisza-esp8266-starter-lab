@@ -42,7 +42,7 @@ export default function ProjectPage() {
             aria-pressed={state.completed}
           >
             {state.completed ? <CheckCircle2 size={16} /> : <Circle size={16} />}
-            {state.completed ? 'Completed — mark as not done' : 'Mark project complete'}
+            {state.completed ? 'Mark as not done' : 'Mark project complete'}
           </button>
         </div>
       </PageHeader>

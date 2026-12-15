@@ -18,7 +18,7 @@ export default function Dashboard() {
   const continueTarget = nextModule
     ? { label: `Continue: ${nextModule.number} ${nextModule.title}`, path: `/modules/${nextModule.slug}`, note: 'Next module in sequence' }
     : nextProject
-      ? { label: `Continue: ${nextProject.title}`, path: `/projects/${nextProject.slug}`, note: 'Modules complete → move to projects' }
+      ? { label: `Continue: ${nextProject.title}`, path: `/projects/${nextProject.slug}`, note: 'Modules complete. Move to projects.' }
       : { label: 'Take the final assessment', path: '/assessment', note: 'All modules and projects marked complete' };
 
   return (

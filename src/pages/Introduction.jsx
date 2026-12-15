@@ -8,7 +8,7 @@ export default function Introduction() {
       <PageHeader
         eyebrow="Getting Started"
         title="What this lab is about"
-        lead="This lab teaches you how to go from a bare ESP8266 board to working IoT projects. You will learn the hardware, the code, and the wiring — then build real things."
+        lead="This lab teaches you how to go from a bare ESP8266 board to working IoT projects. You will learn the hardware, the code, and the wiring, then build real things."
       />
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">

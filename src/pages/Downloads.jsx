@@ -18,7 +18,7 @@ export default function Downloads() {
           <a key={d.name} href={d.href} target="_blank" rel="noopener noreferrer" className="panel block p-5 no-underline hover:border-[var(--accent)] hover:no-underline">
             <p className="font-medium text-[var(--text)]">{d.name}</p>
             <p className="mt-2 text-[0.82rem] leading-6 text-[var(--text-muted)]">{d.desc}</p>
-            <p className="mt-3 font-[var(--font-mono)] text-[0.7rem] text-[var(--accent)]">Official source ?</p>
+            <p className="mt-3 font-[var(--font-mono)] text-[0.7rem] text-[var(--accent)]">View source</p>
           </a>
         ))}
       </div>
