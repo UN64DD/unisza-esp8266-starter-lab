@@ -4,6 +4,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/esp8266-starter-lab/',
+  base: '/unisza-esp8266-starter-lab/',
   plugins: [react(), tailwindcss()],
 })
